@@ -2,19 +2,22 @@
 
 **Computer Software Engineering student** in Amman, Jordan, focused on frontend development and responsive web applications.
 
-I enjoy turning ideas into clean, accessible, user-friendly interfaces and improving my engineering skills through practical projects.
+I turn ideas into clean, accessible, and user-friendly interfaces, while continuously improving my JavaScript and web application skills through practical projects.
 
-## About me
+## What I work on
 
-- Studying Computer Software Engineering at Al-Ahliyya Amman University
-- Interested in frontend development, UI/UX, and web application architecture
-- Learning JavaScript, modern frontend practices, APIs, and responsive design
-- Based in Amman, Jordan
+- Frontend and client-side development
+- Responsive HTML, CSS, and JavaScript interfaces
+- Bilingual experiences with English and RTL Arabic support
+- UI/UX design and accessible components
+- Web application architecture and API integration
 
-## Featured project
+## Featured projects
 
 ### [Jabal GPA Calculator](https://github.com/FaresMhmd/Jabal-GPA-University-GPA-Calculator)
-A bilingual university GPA calculator for semester GPA, cumulative GPA, academic progress, and target GPA planning.
+A bilingual 4.0 GPA planning and reporting website with semester and cumulative calculations, course management, target GPA planning, CSV exports, local preferences, and light/dark themes.
+
+**Built with:** `HTML5` `CSS3` `JavaScript`
 
 ## Tech and tools
 
@@ -27,3 +30,12 @@ A bilingual university GPA calculator for semester GPA, cumulative GPA, academic
 - Web application architecture
 - API integration
 - UI/UX development
+
+## Education
+
+Computer Software Engineering at **Al-Ahliyya Amman University**
+
+## Contact
+
+- GitHub: [@FaresMhmd](https://github.com/FaresMhmd)
+- Location: Amman, Jordan
