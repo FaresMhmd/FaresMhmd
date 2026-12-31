@@ -1,6 +1,6 @@
 # Hi, I'm Fares Hamed
 
-**Computer Software Engineering student** in Amman, Jordan, focused on frontend development and responsive web applications.
+**Software Engineering student** in Amman, Jordan, focused on frontend development and responsive web applications.
 
 I turn ideas into clean, accessible, and user-friendly interfaces, while continuously improving my JavaScript and web application skills through practical projects.
 
