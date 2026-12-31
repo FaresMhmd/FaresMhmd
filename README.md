@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Fares Hamed
 
-<!--
-**FaresMhmd/FaresMhmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Software Engineering student** in Amman, Jordan, focused on frontend development and responsive web applications.
 
-Here are some ideas to get you started:
+I enjoy turning ideas into clean, accessible, user-friendly interfaces and improving my engineering skills through practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Studying Computer Software Engineering at Al-Ahliyya Amman University
+- Interested in frontend development, UI/UX, and web application architecture
+- Learning JavaScript, modern frontend practices, APIs, and responsive design
+- Based in Amman, Jordan
+
+## Featured project
+
+### [Jabal GPA Calculator](https://github.com/FaresMhmd/Jabal-GPA-University-GPA-Calculator)
+A bilingual university GPA calculator for semester GPA, cumulative GPA, academic progress, and target GPA planning.
+
+## Tech and tools
+
+`HTML5` `CSS3` `JavaScript` `Bootstrap` `Git` `GitHub` `Visual Studio`
+
+## Currently learning
+
+- Advanced JavaScript
+- Modern frontend development
+- Web application architecture
+- API integration
+- UI/UX development
